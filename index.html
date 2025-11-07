@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Typing Speed Test — Practice</title>
+    <!-- Link external CSS (we'll add styles next) -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>Typing Speed Test</h1>
+        <p class="subtitle">
+          Type the text shown below. Timer starts on your first keystroke.
+        </p>
+      </header>
+
+      <main>
+        <!-- area that shows the text to type; we'll render each char/word as <span> in JS -->
+        <section id="test-area" class="card">
+          <div id="test-text" class="test-text" aria-live="polite">
+            <!-- TEXT WILL APPEAR HERE -->
+          </div>
+
+          <!-- user types here -->
+          <textarea
+            id="input-area"
+            class="input-area"
+            placeholder="Start typing here..."
+            rows="4"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            spellcheck="false"
+          ></textarea>
+        </section>
+
+        <!-- blaa blaaaaaa -->
+        <div id="results" class="results hidden">
+          <h2>Results</h2>
+          <p id="time">Time Taken: 0s</p>
+          <p id="wpm">WPM: 0</p>
+          <p id="accuracy">Accuracy: 0%</p>
+        </div>
+
+        <!-- stats and controls -->
+        <section id="controls" class="controls">
+          <div class="stats">
+            <div class="stat">Time: <span id="timer">0</span>s</div>
+            <div class="stat"><span id="wpm"></span></div>
+            <div class="stat"><span id="accuracy"></span></div>
+          </div>
+
+          <div class="actions">
+            <button id="reset-btn" type="button">Reset</button>
+            <button id="new-btn" type="button">New Text</button>
+          </div>
+        </section>
+
+        <!-- simple settings -->
+        <section id="settings" class="settings">
+          <label for="difficulty"
+            >Difficulty:
+            <select id="difficulty">
+              <option value="easy">Easy</option>
+              <option value="medium" selected>Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </label>
+
+          <label for="length"
+            >Length:
+            <select id="length">
+              <option value="short">Short</option>
+              <option value="medium" selected>Medium</option>
+              <option value="long">Long</option>
+            </select>
+          </label>
+        </section>
+      </main>
+    </div>
+
+    <!-- Link JS (we'll implement this next) -->
+    <script src="script.js " defer></script>
+  </body>
+</html>

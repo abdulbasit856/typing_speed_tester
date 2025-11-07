@@ -1,0 +1,200 @@
+/* === Reset & Base === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f7fa;
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* === Container === */
+.container {
+  width: 100%;
+  max-width: 800px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+}
+
+/* === Header === */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* === Test Area === */
+.card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.test-text {
+  min-height: 90px;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  user-select: none;
+  line-height: 1.5;
+}
+
+.test-text span {
+  padding: 2px 1px;
+}
+
+/* Colors for feedback */
+.correct {
+  color: green;
+}
+.wrong {
+  color: red;
+}
+.current {
+  border-bottom: 2px solid #007bff;
+}
+
+/* Input area */
+.input-area {
+  width: 100%;
+  font-size: 1.1rem;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  resize: none;
+  background: #fff;
+  transition: border 0.2s;
+}
+
+.input-area:focus {
+  border: 1px solid #007bff;
+}
+
+/* === Controls === */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.stats {
+  display: flex;
+  gap: 15px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.stat span {
+  color: #007bff;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* === Settings === */
+.settings {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.settings label {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+select {
+  margin-left: 8px;
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+}
+
+/* === Footer === */
+.footer {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 15px;
+}
+
+/* === Responsive === */
+@media (max-width: 600px) {
+  .stats {
+    flex-direction: column;
+    gap: 5px;
+  }
+  .settings {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+/* blaaaa blaaaaa */
+.results {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  background: #f9f9f9;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.results.hidden {
+  display: none;
+}
+.results h2 {
+  margin-bottom: 10px;
+}
